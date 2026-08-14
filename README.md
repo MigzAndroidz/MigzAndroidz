@@ -61,7 +61,7 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MigzAndroidz&layout=compact&theme=radical)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MigzAndroidz&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com/?user=MigzAndroidz&theme=radical)
 
 ## 🔗 Connect
 
