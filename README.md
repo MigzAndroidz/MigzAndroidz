@@ -1,6 +1,6 @@
 # Hi, I'm @MigzAndroidz 👋
 
-3rd-year BS Information Technology student at Pamantasan ng Lungsod ng Valenzuela (PLV), building toward full-stack and AI engineering. I lead **Bugs PH**, a hackathon team growing into a developer community, and freelance as a web developer on the side.
+3rd-year BS Information Technology student at Pamantasan ng Lungsod ng Valenzuela (PLV), building toward full-stack and AI engineering. I lead **Bugs PH**, a hackathon team growing into a developer community, and freelance as a web developer on the side. I build civic-tech and AI systems people can actually use, and the developer community around them. Outside tech I'm building a space where student developers find teammates, ship at hackathons, and grow together.
 
 ## 💻 Tech Stack
 
